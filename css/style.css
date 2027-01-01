@@ -1,36 +1,45 @@
-body{
-  font-family: 'Times New Roman', Times, serif;
-  font-size: 120%;
+body {
+  font-family: Verdana, Geneva, sans-serif;
+  font-size: 110%;
 }
 
-header{
-  background-color: aqua;
+header {
+  background-color: #1b4332;
+  text-align: center;
 }
 
-nav{
-  background-color: burlywood;
+nav {
+  background-color: #d8f3dc;
 }
 
-main{
-  background-color: aquamarine;
-  font-size: 14px;
+nav a {
+  color: #1b4332;
 }
 
-footer{
-  background-color: azure;
+main {
+  background-color: #fffdf5;
+  font-size: 1.1em;
 }
 
-li{
+footer {
+  background-color: #d8f3dc;
+}
+
+ul {
+  padding: 0;
+}
+
+li {
   display: inline-block;
   width: 30%;
 }
 
-h1{
+h1 {
   text-align: center;
-  font-family: 'Times New Roman', Times, serif;
-  color: gray;
+  font-style: italic;
+  color: #ffffff;
 }
 
-p{
+p {
   line-height: 1.6;
 }
